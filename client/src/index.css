@@ -1,0 +1,181 @@
+
+/* =========================================
+   EASY GIKOMBA - GLOBAL STYLES
+========================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  color-scheme: light;
+
+  --eg-bg: #f7f7f5;
+  --eg-surface: #ffffff;
+  --eg-surface-secondary: #faf9f6;
+  --eg-text: #292929;
+  --eg-text-secondary: #777777;
+  --eg-border: #eae7e0;
+  --eg-input-bg: #ffffff;
+  --eg-accent: #bd914b;
+  --eg-accent-hover: #a77a31;
+  --eg-accent-soft: #f8f1e6;
+  --eg-shadow: rgba(30, 30, 30, 0.05);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --eg-bg: #171717;
+  --eg-surface: #222222;
+  --eg-surface-secondary: #292929;
+  --eg-text: #f1f1f1;
+  --eg-text-secondary: #aaaaaa;
+  --eg-border: #393939;
+  --eg-input-bg: #292929;
+  --eg-accent: #d2a65e;
+  --eg-accent-hover: #e1b970;
+  --eg-accent-soft: #3a3022;
+  --eg-shadow: rgba(0, 0, 0, 0.2);
+}
+
+html {
+  min-height: 100%;
+  background: var(--eg-bg);
+  transition: background 0.2s ease;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--eg-text);
+  background: var(--eg-bg);
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+/* =========================================
+   SETTINGS PAGE THEME SUPPORT
+========================================= */
+
+.settings-page {
+  color: var(--eg-text);
+}
+
+.settings-card {
+  background: var(--eg-surface);
+  border-color: var(--eg-border);
+  box-shadow: 0 3px 14px var(--eg-shadow);
+}
+
+.settings-header h1,
+.settings-section-heading h2,
+.settings-save-card h3,
+.settings-profile-brand h2,
+.settings-profile-about h3 {
+  color: var(--eg-text);
+}
+
+.settings-header p,
+.settings-section-heading p,
+.settings-profile-brand p,
+.settings-profile-about p {
+  color: var(--eg-text-secondary);
+}
+
+.settings-field label {
+  color: var(--eg-text-secondary);
+}
+
+.settings-field input,
+.settings-field select,
+.settings-field textarea {
+  background: var(--eg-input-bg);
+  color: var(--eg-text);
+  border-color: var(--eg-border);
+}
+
+.settings-field input::placeholder,
+.settings-field textarea::placeholder {
+  color: var(--eg-text-secondary);
+}
+
+.settings-section-heading,
+.settings-profile-top,
+.settings-profile-details,
+.settings-profile-social,
+.settings-edit-actions {
+  border-color: var(--eg-border);
+}
+
+.settings-section-icon {
+  background: var(--eg-accent-soft);
+  color: var(--eg-accent);
+}
+
+.settings-profile-detail strong,
+.settings-save-info strong {
+  color: var(--eg-text);
+}
+
+.settings-profile-detail,
+.settings-profile-social span {
+  color: var(--eg-text-secondary);
+}
+
+.settings-refresh-button,
+.settings-edit-button,
+.settings-cancel-button {
+  background: var(--eg-surface);
+  color: var(--eg-text);
+  border-color: var(--eg-border);
+}
+
+.settings-theme-option {
+  background: var(--eg-surface);
+  color: var(--eg-text);
+  border-color: var(--eg-border);
+}
+
+.settings-theme-note,
+.settings-theme-option small {
+  color: var(--eg-text-secondary);
+}
+
+.settings-save-card > p,
+.settings-save-info span {
+  color: var(--eg-text-secondary);
+}
+
+/* =========================================
+   GLOBAL TRANSITIONS
+========================================= */
+
+button,
+input,
+select,
+textarea,
+.settings-card {
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}

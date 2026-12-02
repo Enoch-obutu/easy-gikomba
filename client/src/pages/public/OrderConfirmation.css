@@ -1,0 +1,177 @@
+
+.confirmation-container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 45px 4% 60px;
+  color: #292929;
+}
+
+.confirmation-card {
+  padding: 35px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.confirmation-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.confirmation-icon.success {
+  background: #eaf5e9;
+  color: #3d7c43;
+}
+
+.confirmation-icon.pending {
+  background: #fff5df;
+  color: #a47c35;
+}
+
+.confirmation-icon.failed {
+  background: #fff0f0;
+  color: #a52a2a;
+}
+
+.confirmation-eyebrow {
+  color: #a47c35;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.confirmation-card h1 {
+  margin: 10px 0;
+  font-size: 29px;
+}
+
+.confirmation-message {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.confirmation-order-number {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 25px 0;
+  padding: 18px;
+  background: #f8f6f1;
+}
+
+.confirmation-order-number span,
+.confirmation-details span {
+  color: #888;
+  font-size: 11px;
+}
+
+.confirmation-order-number strong {
+  font-size: 17px;
+  letter-spacing: 1px;
+}
+
+.confirmation-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.confirmation-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.confirmation-details strong {
+  font-size: 13px;
+}
+
+.confirmation-items,
+.confirmation-delivery {
+  padding: 22px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.confirmation-items h2,
+.confirmation-delivery h2 {
+  font-size: 16px;
+  margin: 0 0 15px;
+}
+
+.confirmation-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 0;
+  font-size: 12px;
+}
+
+.confirmation-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.confirmation-item small,
+.confirmation-delivery p {
+  color: #888;
+  font-size: 12px;
+}
+
+.confirmation-delivery p {
+  margin: 7px 0;
+}
+
+.confirmation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.confirmation-primary,
+.confirmation-secondary {
+  padding: 13px 20px;
+  border-radius: 3px;
+  font-size: 12px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.confirmation-primary {
+  background: #252525;
+  color: #fff;
+}
+
+.confirmation-secondary {
+  border: 1px solid #ddd;
+  color: #292929;
+}
+
+.confirmation-primary:hover {
+  background: #a47c35;
+}
+
+@media (max-width: 550px) {
+  .confirmation-card {
+    padding: 22px;
+  }
+
+  .confirmation-card h1 {
+    font-size: 24px;
+  }
+
+  .confirmation-details {
+    grid-template-columns: 1fr;
+  }
+}
